@@ -1,16 +1,26 @@
-# flutter_todo_app
+# Flutter Todo App 📝
 
-A new Flutter project.
+A simple, clean and beautiful Todo List application built with **Flutter** and **sqflite** for local data persistence.
 
-## Getting Started
+## ✨ Features
 
-This project is a starting point for a Flutter application.
+- Add, complete and delete tasks
+- Mark tasks as completed with checkbox
+- Persistent storage – tasks saved locally using SQLite (sqflite)
+- Clean Material Design UI with cards and smooth animations
+- Empty state and loading indicators
+- User-friendly input validation
 
-A few resources to get you started if this is your first Flutter project:
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🚀 Getting Started
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### Prerequisites
+- Flutter SDK (3.0+ recommended)
+- Android Studio / VS Code with Flutter extension
+
+### Installation
+
+1. Clone the repository
+   ```bash
+   git clone https://github.com/liyoyoapp/flutter-todo-app.git
+   cd flutter-todo-app
